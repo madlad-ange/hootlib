@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+**/*.rs.bk
+
+# Telemetry logs (never commit third-party or team logs)
+*.hoot
+*.wpilog
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
